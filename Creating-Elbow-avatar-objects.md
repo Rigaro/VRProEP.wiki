@@ -4,6 +4,7 @@ The following additional steps are required:
 * The upper part of the elbow should be created with the Tag "Elbow_Upper" and the following components:
 
 ![](https://image.ibb.co/j5BfaV/elbow-Avatar-Options.png)
+
 * The lower part of the elbow should be created with the Tag "Elbow_Lower" and the following components:
 
 ![](https://image.ibb.co/jOnBXA/elbow-Low-Avatar-Options1.png)
