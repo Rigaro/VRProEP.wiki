@@ -1,7 +1,7 @@
 Instructions to create an avatar object:
 * Import model to Unity.
 * Set the respective Tag from the following list:
-* * ResidualLimbAvatar
+  * ResidualLimbAvatar
 * * Socket
 * * Elbow
 * * Elbow_Upper
