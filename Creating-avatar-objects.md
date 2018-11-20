@@ -10,6 +10,7 @@ Instructions to create an avatar object:
   * Forearm
   * Hand
 * Prosthetic elbows are special cases as they are composed of two objects with a HingeJoint.
+* Only Forearms and Hands have colliders. The upper arm collider is handled by the Tracker Frame.
 * Add Rigidbody and Joint components using the displayed options:
 ![Avatar Components](https://image.ibb.co/n9CHpq/avatar-Options.png)
 * Create a JSON description file for the avatar. The JSON file name must be the same as the object name. Do not use spaces or special characters. Use the following format:
