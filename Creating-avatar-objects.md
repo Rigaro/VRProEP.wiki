@@ -10,4 +10,4 @@ Instructions to create an avatar object:
  * Hand
 * Prosthetic elbows are special cases as they are composed of two objects with a HingeJoint.
 * Add Rigidbody and Joint components using the displayed options:
-![](https://drive.google.com/file/d/1nOyxCbyn_fAUf9E78bD_vI9G8s7XumbP/view)
+![Avatar Components](https://image.ibb.co/n9CHpq/avatar-Options.png)
