@@ -13,6 +13,7 @@ Instructions to create an avatar object:
 * Only Forearms and Hands have colliders. The upper arm collider is handled by the Tracker Frame.
 * Add Rigidbody and Joint components using the displayed options:
 ![Avatar Components](https://image.ibb.co/n9CHpq/avatar-Options.png)
+* The prefab's position and rotation are used to adjust the avatar position when instantiating.
 * Create a JSON description file for the avatar. The JSON file name must be the same as the object name. Do not use spaces or special characters. Use the following format:
   * {"name":"ObjectName","dimensions":{"x":length,"y":width},"objectType":0}
   * Where "length" and "width" are replaced by the respective float values, e.g. 0.1.
