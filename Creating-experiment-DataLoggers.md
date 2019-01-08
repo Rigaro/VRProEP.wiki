@@ -1,2 +1,0 @@
-- Create data logger: `DataStreamLogger motionLogger = new DataStreamLogger("Motion");`
-- Add to ExperimentSystem to automatically configure: `ExperimentSystem.AddExperimentLogger(motionLogger);`
