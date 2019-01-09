@@ -17,10 +17,10 @@
                         logData += "," + element.ToString();
                 }
 
-                // Update data and append`
+                // Update data and append
                 taskTime += Time.fixedDeltaTime;
 
-                // Log current data`
+                // Log current data
                 motionLogger.AppendData(logData);
 
 # Closing log:
