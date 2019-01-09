@@ -6,9 +6,7 @@
 - Add new file: `motionLogger.AddNewLogFile(1, iterationNumber, motionDataFormat);`
 # Adding data to log:
 - Example of sensor reading and logging:
-`//
-                // Gather data while experiment is in progress
-                //
+                `// Gather data while experiment is in progress
                 string logData = taskTime.ToString();
                 // Read from all experiment sensors
                 foreach (ISensor sensor in ExperimentSystem.GetActiveSensors())
@@ -18,15 +16,11 @@
                         logData += "," + element.ToString();
                 }
 
-                //
-                // Update data and append
-                //
+                // Update data and append`
                 taskTime += Time.fixedDeltaTime;
 
+                // Log current data`
+                motionLogger.AppendData(logData);
 
-                //
-                // Log current data
-                //
-                motionLogger.AppendData(logData);`
 # Closing log:
 - To be called when finished using a log. `motionLogger.CloseLog();`
