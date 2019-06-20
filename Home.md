@@ -8,5 +8,5 @@ Welcome to the VRProEP wiki!
 
 ## Using the platform
 
-- [Controllers and motion trackers settings.](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
+- [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
 - [Connecting VIVE Trackers and Controller](https://github.com/Rigaro/VRProEP/wiki/Connecting-VIVE-Trackers-and-Controllers)
