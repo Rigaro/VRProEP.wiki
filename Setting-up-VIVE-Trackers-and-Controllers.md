@@ -1,0 +1,14 @@
+- Start SteamVR
+- Open the "Manage VIVE Trackers" window.
+- Turn on and set the forearm tracker to "Right Foot".
+- Turn on and set the residual limb tracker to "Waist".
+- Turn on and set the shoulder tracker to "Right Shoulder".
+- Turn on and set the C7 tracker to "Chest".
+- If using LIV for MR, the LIV Virtual Camera should appear as Camera.
+- Turn on a VIVE Controller.
+- Open the Controller Binding UI.
+- Assign the following bindings to the Controller:
+-- Trackpad (2D): to the controller trackpad.
+-- InterfaceEnableButton: to the controller trackpad button.
+-- ObjectInteractButton: to the controller trigger button.
+-- HandPose: to the controller RAWPOSE.
