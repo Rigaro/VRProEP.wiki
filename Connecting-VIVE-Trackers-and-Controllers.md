@@ -4,7 +4,9 @@ Use the following order to connect to the tracking devices. The order is importa
 
 For the able-bodied and transradial cases: forearm, residual limb (upper arm), shoulder, C7.
 
-For the transhumeral and playground cases: residual limb (upper arm), forearm, shoulder, C7.
+For the transhumeral case: residual limb (upper arm), shoulder, C7.
+
+For the playground (demo) case: residual limb (upper arm), forearm, shoulder, C7.
 
 ## 2. Turn on VIVE Controller.
 
