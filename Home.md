@@ -8,4 +8,4 @@ Welcome to the VRProEP wiki!
 
 ## Setting up the platform
 
-- SteamVR Bindings.
+- [Controllers and motion trackers settings.](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
