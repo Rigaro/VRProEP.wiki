@@ -1,4 +1,4 @@
-# Turning the VR Headset on.
+## Turning the VR Headset on
 It is important to follow this sequence otherwise measurements will not match the location where sensors are placed.
 1. Make sure the VIVE Box and 2 Lighthouses are turned on.
 2. Launch SteamVR and wait until the Headset and 2 Lighthouse icons turn green.
@@ -8,4 +8,13 @@ It is important to follow this sequence otherwise measurements will not match th
 6. Turn the upper-body motion Tracker on.
 7. Turn one Controller on.
 
-# User selection and sensor configuration.
+## Starting Experiment
+1. Launch application (.exe or through Unity Editor).
+2. Select "Experiment Mode".
+3. Go to User Settings and create or select a user.
+4. Select the Avatar type (only able-bodied subjects supported as of V0.4).
+   - Able-bodied for AB case.
+   - Transhumeral for TH case.
+5. Optional: Sensor options. When using EMG interface an EMG sensors needs to be added in this option.
+6. Select experiment: Task-space synergy experiment.
+7. Select mode.
