@@ -10,3 +10,9 @@ Welcome to the VRProEP wiki!
 
 - [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
 - [Connecting VIVE Trackers and Controller](https://github.com/Rigaro/VRProEP/wiki/Connecting-VIVE-Trackers-and-Controllers)
+
+## Modes
+### Demos
+- Playground
+### Experiments
+- [Task-space synergy experiment (TNSRE submission)](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(TNSRE))
