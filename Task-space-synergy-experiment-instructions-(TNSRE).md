@@ -1,3 +1,7 @@
+## Application requirements
+- VRProEP Version: 0.4. Tag Link: https://github.com/Rigaro/VRProEP/releases/tag/0.4
+- Unity Version: 2018.3.8f1
+
 ## Turning the VR Headset on
 It is important to follow this sequence otherwise measurements will not match the location where sensors are placed.
 1. Make sure the VIVE Box and 2 Lighthouses are turned on.
