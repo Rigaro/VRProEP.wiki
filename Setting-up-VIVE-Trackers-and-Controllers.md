@@ -8,7 +8,7 @@
 - Turn on a VIVE Controller.
 - Open the Controller Binding UI.
 - Assign the following bindings to the Controller:
--- Trackpad (2D): to the controller trackpad.
--- InterfaceEnableButton: to the controller trackpad button.
--- ObjectInteractButton: to the controller trigger button.
--- HandPose: to the controller RAWPOSE.
+ - Trackpad (2D): to the controller trackpad.
+ - InterfaceEnableButton: to the controller trackpad button.
+ - ObjectInteractButton: to the controller trigger button.
+ - HandPose: to the controller RAWPOSE.
