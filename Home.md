@@ -6,6 +6,7 @@ Welcome to the VRProEP wiki!
 - A compatible PC (e.g. i7 CPU, GTX1070 GPU, 16GB RAM).
 - 4X VIVE Trackers (V2, 2018).
 
-## Setting up the platform
+## Using the platform
 
 - [Controllers and motion trackers settings.](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
+- [Connecting VIVE Trackers and Controller](https://github.com/Rigaro/VRProEP/wiki/Connecting-VIVE-Trackers-and-Controllers)
