@@ -8,7 +8,7 @@ Welcome to the VRProEP wiki!
 
 ## Using the platform
 
-- [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
+- [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(RA-L-2019))
 - [Connecting VIVE Trackers and Controller](https://github.com/Rigaro/VRProEP/wiki/Connecting-VIVE-Trackers-and-Controllers)
 
 ## Modes
