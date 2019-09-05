@@ -15,4 +15,5 @@ Welcome to the VRProEP wiki!
 ### Demos
 - Playground
 ### Experiments
-- [Task-space synergy experiment (TNSRE submission)](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(TNSRE))
+- [Task-space synergy experiment (RA-L submission)](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(TNSRE))
+- Boni Feedback 2019 (Front. in Neurosc. submission)
