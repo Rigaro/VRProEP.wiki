@@ -3,7 +3,7 @@
 - Add to ExperimentSystem to automatically configure: `ExperimentSystem.AddExperimentLogger(motionLogger);`
 # Initialising log:
 - A new log file needs to be added whenever a log wants to be used.
-- Add new file: `motionLogger.AddNewLogFile(1, iterationNumber, motionDataFormat);`
+- Add new file: `motionLogger.AddNewLogFile(session, iterationNumber, motionDataFormat);`
 # Adding data to log:
 - Example of sensor reading and logging:
 
