@@ -7,7 +7,8 @@ Experiments run on Worlds which have already been developed. The Worlds are just
 # The Experiment Prefab
 The experiment Prefab contains all the objects and scripts needed to run an experiment. It follows the following structure:
 * GameObject (Name: ExperimentName) (Script: ExperimentGameMaster)
- * GameObject (Name: SubjectPositionMarker)
+  *  GameObject (Name: SubjectPositionMarker)
+  *  Your GameObjects
 
 Experiment Prefabs are located in the Resources folder under Experiments (Resources/Experiments).
 
