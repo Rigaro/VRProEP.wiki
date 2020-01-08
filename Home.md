@@ -11,6 +11,12 @@ Welcome to the VRProEP wiki!
 - [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(RA-L-2019))
 - [Connecting VIVE Trackers and Controller](https://github.com/Rigaro/VRProEP/wiki/Connecting-VIVE-Trackers-and-Controllers)
 
+## Developing for the platform
+
+- [Creating a new Experiment](https://github.com/Rigaro/VRProEP/wiki/Creating-a-new-Experiment)
+- [Working with Experiment GameMasters](https://github.com/Rigaro/VRProEP/wiki/Working-with-Experiment-GameMasters)
+- [Working with Experiment DataLoggers](https://github.com/Rigaro/VRProEP/wiki/Working-with-experiment-DataLoggers)
+
 ## Modes
 ### Demos
 - Playground
