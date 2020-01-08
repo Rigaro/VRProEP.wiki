@@ -1,3 +1,5 @@
+A DataLoggers handles logging experiment data to a 'csv' file. The default GameMaster already logs data automatically from all active sensors.
+
 # Creating logger
 - Create data logger: `DataStreamLogger motionLogger = new DataStreamLogger("Motion");`
 - Add to ExperimentSystem to automatically configure: `ExperimentSystem.AddExperimentLogger(motionLogger);`
