@@ -12,4 +12,4 @@ The experiment Prefab contains all the objects and scripts needed to run an expe
 
 Experiment Prefabs are located in the Resources folder under Experiments (Resources/Experiments).
 
-MyExperimentTemplate contains an example of an Experiment Prefab with the MyExperimentTemplate GameMaster **(ADD LINK)**. The Template is located in the Resources folder.
+MyExperimentTemplate contains an example of an Experiment Prefab with the MyExperimentTemplate GameMaster **[Link](https://github.com/Rigaro/VRProEP/blob/v0.6/VRProEP/Assets/2_Scripts/4_GameEngineCore/5_GameMasters/0_Bases/MyExperimentTemplate.cs)**. The Template is located in the Resources folder.
