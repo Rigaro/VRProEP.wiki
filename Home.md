@@ -8,7 +8,7 @@ Welcome to the VRProEP wiki!
 
 ## Using the platform
 
-- [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(RA-L-2019))
+- [Controllers and motion trackers settings](https://github.com/Rigaro/VRProEP/wiki/Setting-up-VIVE-Trackers-and-Controllers)
 - [Connecting VIVE Trackers and Controller](https://github.com/Rigaro/VRProEP/wiki/Connecting-VIVE-Trackers-and-Controllers)
 
 ## Developing for the platform
@@ -21,5 +21,5 @@ Welcome to the VRProEP wiki!
 ### Demos
 - Playground
 ### Experiments
-- [Task-space synergy 2019 (RA-L submission)](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(RA-L-2019))
-- [Boni Feedback 2019 (Front. in Neurosc. submission)](https://github.com/Rigaro/VRProEP/wiki/Boni-feedback-experiment-instructions-(Trans.-in-Neurosc.-2019))
+- [Task-space synergy 2020 (TNSRE submission)](https://github.com/Rigaro/VRProEP/wiki/Task-space-synergy-experiment-instructions-(TNSRE-2020))
+- [Boni Feedback 2020 (Front. in Neurosc. submission)](https://github.com/Rigaro/VRProEP/wiki/Boni-feedback-experiment-instructions-(Trans.-in-Neurosc.-2019))
