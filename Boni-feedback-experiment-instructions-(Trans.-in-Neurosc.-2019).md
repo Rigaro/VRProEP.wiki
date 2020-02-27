@@ -1,6 +1,8 @@
 ## Application requirements
 - VRProEP Version: 0.5.1. Tag Link: https://github.com/Rigaro/VRProEP/releases/tag/0.5.1
-- Unity Version: 2019.1.10f1
+- Unity Version: 2019.1.10f1  
+
+Note: also runs in versions 0.6.x or later with the option to use the Myoband.
 
 ## Turning the VR Headset on
 It is important to follow this sequence otherwise measurements will not match the location where sensors are placed.
