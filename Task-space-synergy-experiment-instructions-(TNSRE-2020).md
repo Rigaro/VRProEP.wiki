@@ -18,7 +18,7 @@ It is important to follow this sequence otherwise measurements will not match th
 3. Go to User Settings and create or select a user.
 4. Select the Avatar type (only able-bodied subjects supported as of V0.4).
    - Able-bodied for AB case.
-   - Transhumeral for TH case.
-5. Optional: Sensor options. When using EMG interface an EMG sensors needs to be added in this option.
+   - Transhumeral for EP, TS, JS cases.
+5. Optional: Sensor options. When using EMG interface (EP case) an EMG sensors needs to be added in this option.
 6. Select experiment: Task-space synergy experiment.
 7. Select mode.
